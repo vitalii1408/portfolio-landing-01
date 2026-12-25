@@ -436,6 +436,9 @@ html[data-theme="dark"] .icon-moon { display: block; }
   object-position: left top;
 }
 .course-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
   display: inline-block;
   background: var(--color-primary);
   color: #fff;
@@ -540,8 +543,8 @@ html[data-theme="dark"] .icon-moon { display: block; }
 
   .hero { padding-top: 64px; }
   .hero-inner { min-height: 460px; padding-bottom: 56px; }
-  .hero-orbit .avatar,
-  .hero-orbit .badge { display: block; }
+  .hero-orbit .avatar { display: block; }
+  .hero-orbit .badge { display: flex; }
   .hero h1 { font-size: 60px; max-width: 560px; }
   .hero-desc { font-size: var(--font-size-body-lg); }
   .hero-cta {
